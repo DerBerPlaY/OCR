@@ -1,0 +1,222 @@
+{
+  "source_lang": "en",
+  "page_count": 1,
+  "pages": [
+    {
+      "page_index": 0,
+      "ocr_language": "en",
+      "width": 1253,
+      "height": 1734,
+      "blocks": [
+        {
+          "type": "text",
+          "text": "88 3. PRIMITIVE ROOTS AND QUADRATIC RECIPOCITY",
+          "bbox": [
+            182,
+            84,
+            607,
+            23
+          ],
+          "confidence": 0.9700000000000001
+        },
+        {
+          "type": "text",
+          "text": "P-1702 THIS FOLLOWS IMMEDIATELY FROM THEOREM 33, SINCE (Z/PZ) =",
+          "bbox": [
+            180,
+            150,
+            897,
+            62
+          ],
+          "confidence": 0.9700000000000001
+        },
+        {
+          "type": "text",
+          "text": "THE FOLLOWING TABLE LISTS THE PRIMITIVE ROOTS FOR THE FIRST SIX PRIMES.",
+          "bbox": [
+            209,
+            279,
+            813,
+            26
+          ],
+          "confidence": 0.9700000000000001
+        },
+        {
+          "type": "text",
+          "text": "NOT DETAILSILE BY, THEN THEPO FOODS A WILLABLE NOT RECEIPT FOR THEAT INTER",
+          "bbox": [
+            181,
+            582,
+            897,
+            61
+          ],
+          "confidence": 0.9700000000000001
+        },
+        {
+          "type": "text",
+          "text": "AND",
+          "bbox": [
+            182,
+            722,
+            45,
+            26
+          ],
+          "confidence": 0.9700000000000001
+        },
+        {
+          "type": "text",
+          "text": "AND IS DEATED BY CALLED THE ANDER OF A WITH RESPECT TO THE PRINTIVE ROODS.",
+          "bbox": [
+            182,
+            800,
+            896,
+            59
+          ],
+          "confidence": 0.9700000000000001
+        },
+        {
+          "type": "text",
+          "text": "IF K1 AND K2 ARE ANY INTEGERS SUCH THAT K1 S K2 AND",
+          "bbox": [
+            181,
+            911,
+            622,
+            27
+          ],
+          "confidence": 0.9700000000000001
+        },
+        {
+          "type": "text",
+          "text": "THEN",
+          "bbox": [
+            181,
+            1016,
+            55,
+            27
+          ],
+          "confidence": 0.9700000000000001
+        },
+        {
+          "type": "text",
+          "text": "AND SO",
+          "bbox": [
+            181,
+            1093,
+            79,
+            29
+          ],
+          "confidence": 0.9700000000000001
+        },
+        {
+          "type": "text",
+          "text": "AMOUNT",
+          "bbox": [
+            180,
+            1170,
+            104,
+            61
+          ],
+          "confidence": 0.9700000000000001
+        },
+        {
+          "type": "text",
+          "text": "THE INDEX MAP INO, IS ALSO CALLED THE DISCATE LOYARDHM TO THE BASE 9",
+          "bbox": [
+            181,
+            1282,
+            898,
+            63
+          ],
+          "confidence": 0.9700000000000001
+        },
+        {
+          "type": "text",
+          "text": "FOR OF EXAMPLE, 2 IS A PRIMITIVE NOT MOONO 13. HERE IS A TABLE OF IN02(A)",
+          "bbox": [
+            180,
+            1351,
+            898,
+            59
+          ],
+          "confidence": 0.9700000000000001
+        },
+        {
+          "type": "formula",
+          "latex": "a \\equiv g ^ { k } { \\pmod { p } }",
+          "bbox": [
+            527,
+            662,
+            204,
+            38
+          ],
+          "confidence": 0.6247
+        },
+        {
+          "type": "formula",
+          "latex": "k \\in \\{ 0 , 1 , \\ldots , p - 2 \\} .",
+          "bbox": [
+            505,
+            752,
+            247,
+            34
+          ],
+          "confidence": 0.5861
+        },
+        {
+          "type": "formula",
+          "latex": "k = \\operatorname { i n d } _ { g } ( a ) .",
+          "bbox": [
+            555,
+            865,
+            148,
+            31
+          ],
+          "confidence": 0.6173
+        },
+        {
+          "type": "formula",
+          "latex": "a \\equiv g ^ { k _ { 1 } } \\equiv g ^ { k _ { 2 } } { \\pmod { p } } ,",
+          "bbox": [
+            481,
+            956,
+            297,
+            40
+          ],
+          "confidence": 0.4761
+        },
+        {
+          "type": "formula",
+          "latex": "g ^ { k _ { 2 } - k _ { 1 } } \\equiv 1 { \\pmod { p } } ,",
+          "bbox": [
+            497,
+            1043,
+            262,
+            38
+          ],
+          "confidence": 0.4019
+        },
+        {
+          "type": "table",
+          "latex": "\\begin{tabular}{|l|l|l|}\n\\hline\nP & P(P-1) & PRIMITIVE ROOTS \\\\\n\\hline\n2 & 1 & 1 \\\\\n\\hline\n3 & 1 & 2 \\\\\n\\hline\n5 & 2 & 2,3 \\\\\n\\hline\n7 & 2 & 3.5 \\\\\n\\hline\n11 & 4 & 2,6,7,8 \\\\\n\\hline\n13 & 4 & 2.6.7.11 \\\\\n\\hline\n\\end{tabular}",
+          "bbox": [
+            432,
+            328,
+            388,
+            230
+          ]
+        },
+        {
+          "type": "table",
+          "latex": "\\begin{tabular}{|l|l|l|l|}\n\\hline\nA & IND2(@) & @ & IND2(A) \\\\\n\\hline\n1 & 0 & 7 & 1 \\\\\n\\hline\n2 & 1 & 8 & 3 \\\\\n\\hline\n3 & 4 & 9 & 8 \\\\\n\\hline\n4 & 2 & 10 & 10 \\\\\n\\hline\n5 & 9 & 11 & 7 \\\\\n\\hline\n6 & 5 & 12 & 6 \\\\\n\\hline\n\\end{tabular}",
+          "bbox": [
+            463,
+            1411,
+            327,
+            236
+          ]
+        }
+      ]
+    }
+  ],
+  "assets": []
+}

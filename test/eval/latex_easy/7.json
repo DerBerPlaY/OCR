@@ -1,0 +1,222 @@
+{
+  "source_lang": "en",
+  "page_count": 1,
+  "pages": [
+    {
+      "page_index": 0,
+      "ocr_language": "en",
+      "width": 1253,
+      "height": 1734,
+      "blocks": [
+        {
+          "type": "text",
+          "text": "88\n3_ Primitive Roots and Quadratic Reciprocity",
+          "bbox": [
+            182,
+            84,
+            607,
+            23
+          ],
+          "confidence": 0.9725
+        },
+        {
+          "type": "text",
+          "text": "Proof: This follows immediately from Theorem 3.3, since |(Z/pz) * | p 1_ D",
+          "bbox": [
+            180,
+            150,
+            897,
+            62
+          ],
+          "confidence": 0.9725
+        },
+        {
+          "type": "text",
+          "text": "The following table lists the primitive roots for the first six primes_",
+          "bbox": [
+            209,
+            279,
+            813,
+            26
+          ],
+          "confidence": 0.9725
+        },
+        {
+          "type": "text",
+          "text": "Let p be a prime; and let g be a primitive root modulo p. If a is an integer not divisible by p, then there exists a unique integer k such that",
+          "bbox": [
+            181,
+            582,
+            897,
+            61
+          ],
+          "confidence": 0.9725
+        },
+        {
+          "type": "text",
+          "text": "and",
+          "bbox": [
+            182,
+            722,
+            45,
+            26
+          ],
+          "confidence": 0.9725
+        },
+        {
+          "type": "text",
+          "text": "This integer k is called the inder of a with respect to the primitive root g, and is denoted by",
+          "bbox": [
+            182,
+            800,
+            896,
+            59
+          ],
+          "confidence": 0.9725
+        },
+        {
+          "type": "text",
+          "text": "lf k1 and k2 are any integers such that k1\nk2 and",
+          "bbox": [
+            181,
+            911,
+            622,
+            27
+          ],
+          "confidence": 0.9725
+        },
+        {
+          "type": "text",
+          "text": "then",
+          "bbox": [
+            181,
+            1016,
+            55,
+            27
+          ],
+          "confidence": 0.9725
+        },
+        {
+          "type": "text",
+          "text": "and SO",
+          "bbox": [
+            181,
+            1093,
+            79,
+            29
+          ],
+          "confidence": 0.9725
+        },
+        {
+          "type": "text",
+          "text": "If a = g' and s0",
+          "bbox": [
+            180,
+            1170,
+            104,
+            61
+          ],
+          "confidence": 0.9725
+        },
+        {
+          "type": "text",
+          "text": "The   index map indg is also called the discrete   logarithm to the base modulo p",
+          "bbox": [
+            181,
+            1282,
+            898,
+            63
+          ],
+          "confidence": 0.9725
+        },
+        {
+          "type": "text",
+          "text": "For example; 2 is primitive root modulo 13. Here is table of ind2 for = 1_ 12:",
+          "bbox": [
+            180,
+            1351,
+            898,
+            59
+          ],
+          "confidence": 0.9725
+        },
+        {
+          "type": "formula",
+          "latex": "a \\equiv g ^ { k } { \\pmod { p } }",
+          "bbox": [
+            527,
+            662,
+            204,
+            38
+          ],
+          "confidence": 0.6247
+        },
+        {
+          "type": "formula",
+          "latex": "k \\in \\{ 0 , 1 , \\ldots , p - 2 \\} .",
+          "bbox": [
+            505,
+            752,
+            247,
+            34
+          ],
+          "confidence": 0.5861
+        },
+        {
+          "type": "formula",
+          "latex": "k = \\operatorname { i n d } _ { g } ( a ) .",
+          "bbox": [
+            555,
+            865,
+            148,
+            31
+          ],
+          "confidence": 0.6173
+        },
+        {
+          "type": "formula",
+          "latex": "a \\equiv g ^ { k _ { 1 } } \\equiv g ^ { k _ { 2 } } { \\pmod { p } } ,",
+          "bbox": [
+            481,
+            956,
+            297,
+            40
+          ],
+          "confidence": 0.4761
+        },
+        {
+          "type": "formula",
+          "latex": "g ^ { k _ { 2 } - k _ { 1 } } \\equiv 1 { \\pmod { p } } ,",
+          "bbox": [
+            497,
+            1043,
+            262,
+            38
+          ],
+          "confidence": 0.4019
+        },
+        {
+          "type": "table",
+          "latex": "\\begin{tabular}{|l|l|l|}\n\\hline\n &  & primitive roots \\\\\n\\hline\n2 &  &  \\\\\n\\hline\n3 &  &  \\\\\n\\hline\n5 & 2 & 2.3 \\\\\n\\hline\n &  & 3.5 \\\\\n\\hline\n11 &  & 2.6.7.8 \\\\\n\\hline\n13 &  & 2.6.7 - \\\\\n\\hline\n\\end{tabular}",
+          "bbox": [
+            432,
+            328,
+            388,
+            230
+          ]
+        },
+        {
+          "type": "table",
+          "latex": "\\begin{tabular}{|l|l|l|l|}\n\\hline\n & ind2' &  & ind2' \\\\\n\\hline\n &  &  & 11 \\\\\n\\hline\n2 &  &  & 3 \\\\\n\\hline\n3 &  &  &  \\\\\n\\hline\n &  & 10 & 10 \\\\\n\\hline\n5 &  & 11 &  \\\\\n\\hline\n &  & 12 &  \\\\\n\\hline\n\\end{tabular}",
+          "bbox": [
+            463,
+            1411,
+            327,
+            236
+          ]
+        }
+      ]
+    }
+  ],
+  "assets": []
+}

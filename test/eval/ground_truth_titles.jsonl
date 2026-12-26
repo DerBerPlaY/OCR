@@ -1,0 +1,8 @@
+{"id": "1", "source": "test_scans", "page": "1.jpg", "file": "crops/1_title.png", "lang": "ru", "ref": "ЗАВИСИМОСТЬ ЛИМФОГЕННОГО МЕТАСТАЗИРОВАНИЯ РАКА МОЛОЧНОЙ ЖЕЛЕЗЫ ОТ ГИСТОЛОГИЧЕСКОГО ВАРИАНТА И ЛОКАЛИЗАЦИИ ОПУХОЛИ", "bbox": [225, 222, 792, 47], "pick": "title"}
+{"id": "2", "source": "test_scans", "page": "2.jpg", "file": "crops/2_top_text.png", "lang": "ru", "ref": "Материалы Международной конференции «Интеллектуальные САПР»", "bbox": [248, 197, 744, 19], "pick": "top_text"}
+{"id": "3", "source": "test_scans", "page": "3.jpg", "file": "crops/3_title.png", "lang": "ru", "ref": "2.2. Синтез операторов агрегирования информации по экспертным описаниям", "bbox": [119, 627, 1000, 23], "pick": "title"}
+{"id": "4", "source": "test_scans", "page": "4.jpg", "file": "crops/4_title.png", "lang": "ru", "ref": "Создание структурной модели", "bbox": [119, 697, 379, 27], "pick": "title"}
+{"id": "5", "source": "test_scans", "page": "5.jpg", "file": "crops/5_title.png", "lang": "ru", "ref": "Таблица 2", "bbox": [830, 782, 92, 22], "pick": "title"}
+{"id": "6", "source": "test_scans", "page": "6.jpg", "file": "crops/6_title.png", "lang": "ru", "ref": "АНАЛИЗ ВЛИЯНИЯ МАГНИТНОГО ПОЛЯ НА ДРЕЙФОВЫЕ ХАРАКТЕРИСТИКИ И ГАЛЬВАНОМАГНИТНЫЕ ПАРАМЕТРЫ ПОЛУПРОВОДНИКОВ С ПЕРЕМЕННОЙ ЭФФЕКТИВНОЙ МАССОЙ НОСИТЕЛЕЙ ЗАРЯДА", "bbox": [200, 220, 914, 134], "pick": "title"}
+{"id": "7", "source": "test_scans", "page": "7.jpg", "file": "crops/7_top_text.png", "lang": "en", "ref": "88 3. Primitive Roots and Quadratic Reciprocity", "bbox": [182, 84, 607, 23], "pick": "top_text"}
+{"id": "8", "source": "test_scans", "page": "8.jpg", "file": "crops/8_title.png", "lang": "en", "ref": "Problem Set 2.3", "bbox": [241, 730, 269, 34], "pick": "title"}

@@ -1,0 +1,17 @@
+numpy>=1.24.0,<2.0
+opencv-python-headless>=4.8.0
+Pillow>=10.0.0
+pydantic>=2.5.0
+pydantic-settings>=2.1.0
+PyYAML>=6.0
+fastapi>=0.109.0
+uvicorn>=0.27.0
+python-multipart>=0.0.6
+torch>=2.0.0
+transformers>=4.36.0
+huggingface_hub>=0.23.0
+datasets>=2.18.0
+tqdm>=4.66.0
+# опционально, ускоряет HF download:
+# hf_transfer>=0.1.6
+easyocr>=1.7.0

@@ -1,0 +1,29 @@
+# Шаблон. Пути model_name / pretrained / tokenizer подставляет scripts/eval_unimer_em.py.
+model:
+  arch: unimernet
+  model_type: unimernet
+  model_config:
+    model_name: PLACEHOLDER
+    max_seq_len: 1536
+  load_pretrained: false
+  load_finetuned: false
+  pretrained: ""
+  tokenizer_config:
+    path: PLACEHOLDER
+
+datasets:
+  formula_rec_eval:
+    vis_processor:
+      eval:
+        name: formula_image_eval
+        image_size: [192, 672]
+
+run:
+  task: unimernet_train
+  device: cuda
+  distributed: false
+  evaluate: true
+  generate_cfg:
+    temperature: 0.0
+    do_sample: false
+    top_p: 0.95

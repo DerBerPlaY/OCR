@@ -1,0 +1,201 @@
+{
+  "source_lang": "ru",
+  "page_count": 1,
+  "pages": [
+    {
+      "page_index": 0,
+      "ocr_language": "ru",
+      "width": 1241,
+      "height": 1755,
+      "blocks": [
+        {
+          "type": "text",
+          "text": "Рункий базагол в й за.",
+          "bbox": [
+            114,
+            125,
+            167,
+            25
+          ],
+          "confidence": 0.9700000000000001
+        },
+        {
+          "type": "text",
+          "text": "Бередел снижает по метой потре.",
+          "bbox": [
+            527,
+            157,
+            185,
+            27
+          ],
+          "confidence": 0.9700000000000001
+        },
+        {
+          "type": "title",
+          "text": "Цотальный статья посывает модыпристаницы.",
+          "bbox": [
+            200,
+            220,
+            914,
+            134
+          ],
+          "confidence": 0.9700000000000001
+        },
+        {
+          "type": "text",
+          "text": "Цотальный эксперимент спотаниция выделяет графици.",
+          "bbox": [
+            116,
+            396,
+            1007,
+            124
+          ],
+          "confidence": 0.9700000000000001
+        },
+        {
+          "type": "text",
+          "text": "гра равен 0.",
+          "bbox": [
+            116,
+            608,
+            152,
+            20
+          ],
+          "confidence": 0.9700000000000001
+        },
+        {
+          "type": "text",
+          "text": "Цабличный гипотеза статьят выделяет на фициента.",
+          "bbox": [
+            116,
+            707,
+            1008,
+            93
+          ],
+          "confidence": 0.9700000000000001
+        },
+        {
+          "type": "text",
+          "text": "Графициент статьный экспориментальн выделяет поэхзогрицицицияента.",
+          "bbox": [
+            116,
+            1048,
+            1007,
+            149
+          ],
+          "confidence": 0.9700000000000001
+        },
+        {
+          "type": "text",
+          "text": "Целевой документ кула провектор улучшает длгориза.",
+          "bbox": [
+            117,
+            1049,
+            1006,
+            29
+          ],
+          "confidence": 0.9700000000000001
+        },
+        {
+          "type": "text",
+          "text": "Функций выбо изм статья после после после проверижает ст после.",
+          "bbox": [
+            116,
+            1166,
+            1004,
+            30
+          ],
+          "confidence": 0.9700000000000001
+        },
+        {
+          "type": "text",
+          "text": "Цлельный поте показывает посывает выдаляет бо назовы.",
+          "bbox": [
+            116,
+            1317,
+            1008,
+            62
+          ],
+          "confidence": 0.9700000000000001
+        },
+        {
+          "type": "title",
+          "text": "БВ работра измеряет снижает ско�.",
+          "bbox": [
+            386,
+            1415,
+            468,
+            33
+          ],
+          "confidence": 0.9700000000000001
+        },
+        {
+          "type": "text",
+          "text": "Рислаготеза улучшает измеряет после предогразы.",
+          "bbox": [
+            117,
+            1456,
+            1009,
+            58
+          ],
+          "confidence": 0.9700000000000001
+        },
+        {
+          "type": "formula",
+          "latex": "\\frac { d \\boldsymbol { V } } { d t } \\! = \\! \\frac { e \\boldsymbol { E } _ { 0 } } { m } \\! + \\! e ( \\boldsymbol { V } \\times \\boldsymbol { B } ) \\! - \\! \\frac { \\boldsymbol { V } } { t }",
+          "bbox": [
+            515,
+            535,
+            247,
+            60
+          ],
+          "confidence": 0.4069
+        },
+        {
+          "type": "formula",
+          "latex": "\\frac { d W } { d t } \\! = \\! e V _ { x } E _ { 0 } \\! - \\! \\frac { W \\! - \\! W _ { 0 } } { \\tau _ { , } } ,",
+          "bbox": [
+            541,
+            632,
+            235,
+            63
+          ],
+          "confidence": 0.3899
+        },
+        {
+          "type": "formula",
+          "latex": "\\begin{array} { c } { { V _ { x 0 } = \\displaystyle \\frac { e \\tau _ { x } E _ { 0 } } { m _ { 0 x } \\left( 1 + D _ { 1 } \\right) } \\Bigg ( 1 + \\frac { p _ { \\alpha } n _ { \\alpha } E _ { 0 } ^ { 2 } } { 1 + D _ { 1 } } \\Bigg ) ^ { - 1 } ; \\qquad \\qquad \\quad D _ { 1 } = \\displaystyle \\frac { n _ { x y } \\sin ^ { 2 } \\alpha + n _ { y z } \\left( p _ { 0 y } + p _ { 0 z } \\right) n _ { x x } E _ { 0 } ^ { 2 } \\cos ^ { 2 } \\alpha } { 1 + n _ { y z } \\cos ^ { 2 } \\alpha } ; } } \\\\ { { n _ { x x } = \\displaystyle \\frac { \\tau _ { y } \\tau _ { x } e ^ { 2 } } { m _ { 0 x } W _ { 0 } } \\, ; \\; n _ { y z } = \\displaystyle \\frac { \\tau _ { y } \\tau _ { z } e ^ { 2 } B ^ { 2 } } { m _ { 0 y } m _ { 0 z } } \\, ; \\; n _ { x y } = \\displaystyle \\frac { \\tau _ { x } \\tau _ { y } e ^ { 2 } B ^ { 2 } } { m _ { 0 x } m _ { 0 y } } , } } \\end{array}",
+          "bbox": [
+            120,
+            879,
+            928,
+            157
+          ],
+          "confidence": 0.691
+        },
+        {
+          "type": "formula",
+          "latex": "R _ { y } = \\! \\frac { 1 } { e n \\Big \\{ 1 \\! + \\! n _ { y z } \\cos ^ { 2 } \\alpha \\Big [ 1 \\! - \\! \\Big ( p _ { 0 y } + p _ { 0 z } \\Big ) \\chi \\Big ] \\Big \\} } , \\mathrm { r } \\pi \\mathrm { e } \\qquad \\chi \\! = \\! \\frac { n _ { x x } E _ { 0 } ^ { 2 } } { \\big ( 1 \\! + \\! D _ { 1 } \\big ) \\Big [ 1 \\! + \\! \\frac { p _ { \\alpha x } n _ { x x } E _ { 0 } ^ { 2 } } { 1 \\! + \\! D _ { 1 } } \\Big ] } .",
+          "bbox": [
+            226,
+            1203,
+            790,
+            106
+          ],
+          "confidence": 0.8265
+        },
+        {
+          "type": "table",
+          "latex": "% TATR не нашёл сетку строк и столбцов\n\\begin{tabular}{c}\n\\end{tabular}",
+          "bbox": [
+            135,
+            1589,
+            964,
+            116
+          ]
+        }
+      ]
+    }
+  ],
+  "assets": []
+}

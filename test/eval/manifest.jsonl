@@ -1,0 +1,8 @@
+{"id": "1", "source": "test_scans", "page": "1.jpg", "file": "crops/1_title.png", "lang": "ru", "ref": "", "bbox": [225, 222, 792, 47], "pick": "title"}
+{"id": "2", "source": "test_scans", "page": "2.jpg", "file": "crops/2_top_text.png", "lang": "ru", "ref": "", "bbox": [248, 197, 744, 19], "pick": "top_text"}
+{"id": "3", "source": "test_scans", "page": "3.jpg", "file": "crops/3_title.png", "lang": "ru", "ref": "", "bbox": [119, 627, 1000, 23], "pick": "title"}
+{"id": "4", "source": "test_scans", "page": "4.jpg", "file": "crops/4_title.png", "lang": "ru", "ref": "", "bbox": [119, 697, 379, 27], "pick": "title"}
+{"id": "5", "source": "test_scans", "page": "5.jpg", "file": "crops/5_title.png", "lang": "ru", "ref": "", "bbox": [830, 782, 92, 22], "pick": "title"}
+{"id": "6", "source": "test_scans", "page": "6.jpg", "file": "crops/6_title.png", "lang": "ru", "ref": "", "bbox": [200, 220, 914, 134], "pick": "title"}
+{"id": "7", "source": "test_scans", "page": "7.jpg", "file": "crops/7_top_text.png", "lang": "ru", "ref": "", "bbox": [182, 84, 607, 23], "pick": "top_text"}
+{"id": "8", "source": "test_scans", "page": "8.jpg", "file": "crops/8_title.png", "lang": "ru", "ref": "", "bbox": [241, 730, 269, 34], "pick": "title"}
